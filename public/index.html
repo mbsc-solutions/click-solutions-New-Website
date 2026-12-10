@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Click Solutions | Your services. One click. Anywhere.</title>
+<meta name="description" content="Click Solutions helps you access financial, government and digital services with clear guidance and human support.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%96%B1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<noscript><style>.rv{opacity:1!important;transform:none!important}.intro{display:none!important}</style></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="intro" aria-hidden="true"><span class="logo">CS</span></div>
+<div id="bar"></div>
+<header>
+ <div class="wrap hin">
+  <a class="brand" href="#home" aria-label="Click Solutions home"><span class="logo">CS</span><span>Click Solutions<small>Financial &amp; Digital Services</small></span></a>
+  <nav id="nav" aria-label="Main">
+   <a class="l on" href="#home">Home</a><a class="l" href="#services">Services</a><a class="l" href="#docs">Docs guide</a><a class="l" href="#how">How it works</a><a class="l" href="#about">Why us</a><a class="l" href="#contact">Contact</a>
+  </nav>
+  <div style="display:flex;gap:8px;align-items:center">
+   <button class="ib hide-m" data-pal aria-label="Search services">⌕ Search <kbd>Ctrl K</kbd></button>
+   <button class="ib" id="theme" aria-label="Toggle dark mode">◐</button>
+   <button class="ib" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap hg">
+  <div class="rv">
+   <div class="eyebrow">Your digital service desk</div>
+   <h1>Get help with<span class="rot" id="rot" aria-live="off">loans.</span></h1>
+   <p class="lede">Financial assistance, government documentation and everyday digital services, with guided human support from one place.</p>
+   <div class="acts">
+    <a class="btn p" href="#services">Explore services →</a>
+    <a class="btn s" data-wa="Hello Click Solutions, I need assistance." href="#" target="_blank" rel="noopener">◉ Chat on WhatsApp</a>
+   </div>
+   <div class="trust"><span><b>✓</b>Clear guidance</span><span><b>✓</b>Human assistance</span><span><b>✓</b>Convenient access</span></div>
+  </div>
+  <div class="desk rv" id="desk">
+   <div class="top"><span>CLICK SOLUTIONS</span><span class="live"><i></i>ONLINE</span></div>
+   <h3>What can we<br><em>help you with?</em></h3>
+   <button class="fake" data-pal><span>⌕</span> Search a service, e.g. PAN, UAN, ITR <kbd>Ctrl K</kbd></button>
+   <div class="quick">
+    <button data-jump="Financial"><span>₹</span><b>Loans &amp; cards</b><small>Financial</small></button>
+    <button data-jump="Government"><span>▤</span><b>Documents</b><small>Forms &amp; certificates</small></button>
+    <button data-jump="Everyday"><span>ϟ</span><b>Bills</b><small>Everyday</small></button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div class="tk" id="tk"><span>Loans</span><i>✺</i><span>PAN Card</span><i>✺</i><span>UAN &amp; EPFO</span><i>✺</i><span>ITR Filing</span><i>✺</i><span>Insurance</span><i>✺</i><span>Bill Payments</span><i>✺</i><span>Credit Cards</span><i>✺</i><span>Legal Drafting</span><i>✺</i><span>Certificates</span><i>✺</i></div></div>
+
+<section class="sec alt" id="services">
+ <div class="wrap">
+  <div class="rv"><div class="eyebrow">Our services</div><h2>Find the right service.</h2><p class="lede">Search, filter or press <kbd>Ctrl K</kbd> to jump straight to any service.</p></div>
+  <div class="tools">
+   <label class="search"><span>⌕</span><input id="q" type="search" placeholder="Search, e.g. UAN, PAN, ITR…" autocomplete="off" aria-label="Search services"></label>
+   <div class="chips" id="chips" role="group" aria-label="Filter categories"></div>
+  </div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <div class="empty" id="none" hidden><h3>No matching service found</h3><p>Try another keyword, or <a href="#contact" style="color:var(--blue);font-weight:700">talk to our team →</a></p></div>
+  <div class="note"><i>i</i><p style="margin:0">Availability, eligibility, documentation and final processing are subject to the relevant provider or government authority. Our team will confirm the requirements before you proceed.</p></div>
+ </div>
+</section>
+
+<section class="sec" id="docs"><div class="wrap">
+ <div class="rv"><div class="eyebrow">AI document guide</div><h2>What documents do I need?</h2><p class="lede">Ask about any service or registration. Our AI lists the documents usually required, so you can get ready before you visit or message us.</p></div>
+ <div class="dg rv">
+  <form id="dq" class="dform"><input id="dqi" placeholder="e.g. New PAN card, Udyam registration, passport renewal…" maxlength="160" aria-label="Task or registration" autocomplete="off"><button class="btn p" id="dgo" type="submit">✦ Get checklist</button></form>
+  <div class="chips" id="dchips" aria-label="Examples"></div>
+  <div id="dout" class="dout" aria-live="polite"></div>
+ </div>
+</div></section>
+
+<section class="sec" id="how">
+ <div class="wrap" style="text-align:center">
+  <div class="rv"><div class="eyebrow" style="justify-content:center">How it works</div><h2>Getting started is simple.</h2></div>
+  <div class="steps" id="steps">
+   <div class="step"><div class="n">01</div><h3>Choose a service</h3><p>Browse the categories or search for the exact service.</p></div>
+   <div class="step"><div class="n">02</div><h3>Check requirements</h3><p>We explain documents, eligibility and applicable charges.</p></div>
+   <div class="step"><div class="n">03</div><h3>Connect with us</h3><p>Share your enquiry and get guidance on the right route.</p></div>
+   <div class="step"><div class="n">04</div><h3>Stay informed</h3><p>Updates from our team. Final outcomes rest with the provider or authority.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt" id="about">
+ <div class="wrap fg">
+  <div class="rv"><div class="eyebrow">Why Click Solutions</div><h2>A simpler way to the services you need.</h2>
+   <div class="fl">
+    <div><span>01</span><p style="margin:0"><b>Many services, one starting point</b><small>Financial, documentation and everyday digital help together.</small></p></div>
+    <div><span>02</span><p style="margin:0"><b>Clear next steps</b><small>Know the process and charges before you confirm a request.</small></p></div>
+    <div><span>03</span><p style="margin:0"><b>Real human support</b><small>Talk to our team whenever you need clarification.</small></p></div>
+   </div>
+  </div>
+  <div class="promise rv"><small>THE CLICK SOLUTIONS PROMISE</small><q>Your time matters. <em>Let’s make every click count.</em></q><small>CLICK SOLUTIONS · FINANCIAL &amp; DIGITAL SERVICES</small></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap"><div class="assist rv"><div><div class="eyebrow">Need a hand?</div><h2>Not sure which service is right?</h2><p>Tell us what you’re trying to get done and we’ll point you to the relevant service and next step.</p></div><a class="btn w" data-wa="Hello Click Solutions, I need help finding the right service." href="#" target="_blank" rel="noopener">Talk to our team ↗</a></div></div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap faq">
+  <div class="rv"><div class="eyebrow">Good to know</div><h2>Questions, answered.</h2><a href="#contact" style="color:var(--blue);font-weight:700">Still have questions? Contact us →</a></div>
+  <div id="faq" class="rv">
+   <details><summary>Is Click Solutions a government website?<span>+</span></summary><p>No. Click Solutions is an independent service-assistance business. It is not a government department, government portal, bank, lender or insurance company.</p></details>
+   <details><summary>Can I complete every service online?<span>+</span></summary><p>Not always. Some services may need in-person verification, biometrics, original documents, an appointment or action by the relevant authority or provider. We’ll explain the route before you proceed.</p></details>
+   <details><summary>How much will a service cost?<span>+</span></summary><p>Charges vary by service and provider. Ask for the government/provider fee, Click Solutions assistance charge and any taxes separately before confirming.</p></details>
+   <details><summary>How long does a service take?<span>+</span></summary><p>Timelines depend on the service, your documents and the responsible provider or authority. We don’t guarantee approval or a fixed completion date.</p></details>
+   <details><summary>Can I send my Aadhaar, OTP or bank details on WhatsApp?<span>+</span></summary><p>Never share OTPs, PINs, passwords, card security codes or biometric information. Don’t send sensitive documents until our approved submission process and its purpose have been explained to you.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="contact">
+ <div class="wrap cg">
+  <div class="rv"><div class="eyebrow">Contact</div><h2>Let’s get your next step started.</h2><p class="lede">Tell us what you need help with and we’ll guide you on availability and next steps.</p>
+   <div class="acts"><a class="btn p" data-wa="Hello Click Solutions, I would like to make an enquiry." href="#" target="_blank" rel="noopener">◉ WhatsApp us</a><a class="btn s" href="tel:+917093334820">Call 70933 34820</a></div></div>
+  <div class="cc rv">
+   <small>CONNECT WITH CLICK SOLUTIONS</small>
+   <div class="row"><span class="ic">☎</span><div><small>PHONE / WHATSAPP</small><a href="tel:+917093334820">+91 70933 34820</a></div></div>
+   <div class="row"><span class="ic">◷</span><div><small>SUPPORT</small><b style="font-size:15px">Speak to our service team</b><div style="font-size:13px;color:var(--mut)">Ask about availability and working hours.</div></div></div>
+   <p class="ft">Never send OTPs, passwords, PINs or full payment-card details to anyone claiming to represent Click Solutions.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Click Solutions. All rights reserved.</span><span>Independent service-assistance business. Not a government website.</span></div></footer>
+<nav class="mobile-dock" aria-label="Quick navigation">
+ <a href="#home" class="dock-link on"><span aria-hidden="true">⌂</span><small>Home</small></a>
+ <a href="#services" class="dock-link"><span aria-hidden="true">▦</span><small>Services</small></a>
+ <a href="#docs" class="dock-link"><span aria-hidden="true">✦</span><small>Docs guide</small></a>
+ <a href="#contact" class="dock-link"><span aria-hidden="true">◉</span><small>Contact</small></a>
+</nav>
+<a class="fab" data-wa="Hello Click Solutions, I need assistance." href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◉ <b>Chat with us</b></a>
+
+<div class="ov" id="sheet" aria-hidden="true"><section class="dlg" role="dialog" aria-modal="true" aria-labelledby="sT">
+ <button class="ib x" data-close aria-label="Close">✕</button>
+ <div class="eyebrow" id="sG"></div><h2 id="sT"></h2><p class="lede" id="sD"></p>
+ <div class="tag" style="margin-bottom:8px">Tap to select what you need</div>
+ <div class="pick" id="sP"></div>
+ <div class="caut">Eligibility, documents, charges and timelines are confirmed for your selection. Don’t share OTPs, PINs or passwords.</div>
+ <button class="btn p" id="sGo" style="width:100%"></button>
+ <button class="btn s" id="sDoc" type="button" style="width:100%;margin-top:12px">✦ What documents do I need?</button>
+</section></div>
+
+<div class="ov" id="enq" aria-hidden="true"><section class="dlg" role="dialog" aria-modal="true" aria-labelledby="eT">
+ <button class="ib x" data-close aria-label="Close">✕</button>
+ <div class="eyebrow">Service enquiry</div><h2 id="eT">Tell us what you need.</h2>
+ <p class="lede">We’ll prepare a WhatsApp message for you to review. Nothing is sent until you choose to send it.</p>
+ <form id="f">
+  <label for="n">Your name</label><input id="n" type="text" required maxlength="70" placeholder="Enter your name" autocomplete="name">
+  <label for="p">Mobile number</label><input id="p" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" required placeholder="10-digit mobile number" autocomplete="tel-national">
+  <label for="s">Service you need</label><input id="s" type="text" required maxlength="300">
+  <label for="t">Requirement <span style="font-weight:500">(optional)</span></label><textarea id="t" rows="3" placeholder="Please don’t include Aadhaar, PAN, bank account numbers, OTPs or passwords."></textarea>
+  <label class="cons"><input type="checkbox" required><span>I agree that Click Solutions may use these details to respond to this enquiry.</span></label>
+  <button class="btn p" style="width:100%" type="submit">Continue on WhatsApp ↗</button>
+ </form>
+</section></div>
+
+<div class="ov pal" id="pal" aria-hidden="true"><section class="dlg" role="dialog" aria-modal="true" aria-label="Search services">
+ <div class="in"><span>⌕</span><input id="pq" placeholder="Search any service…" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="pr"><kbd>Esc</kbd></div>
+ <div class="res" id="pr" role="listbox"></div>
+ <div class="hint"><span>↑↓ navigate</span><span>↵ open</span></div>
+</section></div>
+<div id="toast" role="status"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
